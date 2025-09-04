@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>flex-box pricing table</title>
+        <style>
+            li{
+                list-style: none;
+            }
+            body{
+                background:linear-gradient(to right, #c1bdba, #dd2929);
+            }
+           
+            .container{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 40px;
+                margin-top: 50px;
+                flex-wrap: wrap;
+                width:100%;
+                height: 80vh;
+            }
+            .container div{
+                width:10em;
+                height:20em;
+                border: 2px solid black transparent;
+                border-radius: 10px;
+                align-items: center;
+                font-size: 1.2em;
+                padding: 10px;
+                margin-top: 20px;
+                background: white;
+                
+            }
+          
+            .basic .head{
+                background:linear-gradient(to right, #ff512f, #dd2476);
+                height: 2em;
+                text-align: center;
+                color: white;
+                font-size: 1.5em;
+                border-radius: 10px 10px 0 0;
+                padding-top: 10px;
+
+            }
+            .standered .head{
+                background:linear-gradient(to right, #1f4037, #99f2c8);
+                height: 2em;
+                text-align: center;
+                color: white;
+                font-size: 1.5em;
+                border-radius: 10px 10px 0 0;
+                padding-top: 10px;
+
+            }
+            .premium .head{
+                background:linear-gradient(to right, #4568dc, #b06ab3);
+                height: 2em;
+                text-align: center;
+                color: white;
+                font-size: 1.5em;
+                border-radius: 10px 10px 0 0;
+                padding-top: 10px;
+
+            }
+
+
+
+
+
+            .basic .price{
+                text-align: center;
+                font-size: 1.5em;
+                margin-top: 10px;
+                margin-bottom: 10px;
+                font-weight: bold;
+            }
+            .standered .price{
+                text-align: center;
+                font-size: 1.5em;
+                margin-top: 10px;
+                margin-bottom: 10px;
+                font-weight: bold;
+            }
+            .premium .price{
+                text-align: center;
+                font-size: 1.5em;
+                margin-top: 10px;
+                margin-bottom: 10px;
+                font-weight: bold;
+            }
+
+
+
+
+
+
+
+            .basic .info{
+                margin-top: 15px;
+                margin-left: 15px;
+                font-size:.8em;
+            }
+            .standered .info{
+                margin-top: 15px;
+                margin-left: 15px;
+                font-size:.8em;
+            }
+            .premium .info{
+                margin-top: 15px;
+                margin-left: 15px;
+                font-size:.8em;
+            }
+
+
+
+
+
+
+            .basic a{
+                text-decoration: none;
+                background:linear-gradient(to right, #ff512f, #dd2476);
+                color: white;
+                padding: 10px 20px;
+                border-radius: 20px;
+                margin-left: 25%;
+                position: relative;
+                top: 50px;
+                
+            }
+            .standered a{
+                text-decoration: none;
+                background:linear-gradient(to right, #1f4037, #99f2c8);
+                color: white;
+                padding: 10px 20px;
+                border-radius: 20px;
+                margin-left: 25%;
+                position: relative;
+                top: 50px;
+                
+            }
+            .premium a{
+                text-decoration: none;
+                background:linear-gradient(to right, #4568dc, #b06ab3);
+                color: white;
+                padding: 10px 20px;
+                border-radius: 20px;
+                margin-left: 25%;
+                position: relative;
+                top: 50px;
+                
+            }
+
+
+
+
+
+            .basic a:hover{
+                background:linear-gradient(to right, #dd2476, #ff512f);
+                opacity: 0.8;
+            }
+            .standered a:hover{
+                background:linear-gradient(to right, #99f2c8, #1f4037);
+                opacity: 0.8;
+            }
+            .premium a:hover{
+                background:linear-gradient(to right, #b06ab3, #4568dc);
+                opacity: 0.8;
+            }
+
+
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="basic">
+                <li class="head">Basic</li>
+                <li class="price">$11.99 / Month</li>
+                <li class="info">✅ 10 GB Storage</li>
+                <li class="info">✅ 1 User</li>
+                <li class="info">❌ Support</li>
+                <a href="#">Sign Up</a>
+
+            </div>
+            <div class="standered">
+                <li class="head">Standard</li>
+                <li class="price">$19.99 / Month</li>
+                <li class="info">✅ 50 GB Storage</li>
+                <li class="info">✅ 5 Users</li>
+                <li class="info">✅ Phone-Email Support</li>
+                <a href="#">Sign Up</a>
+
+            </div>
+            <div class="premium">
+                <li class="head">Premium</li>
+                <li class="price">$49.99 / Month</li>
+                <li class="info">✅ 100 GB Storage</li>
+                <li class="info">✅ 10 Users</li>
+                <li class="info">✅ 24/7 Support</li>
+                <a href="#">Sign Up</a>
+
+            </div>
+        </div>
+        
+    </body>
+</html>
